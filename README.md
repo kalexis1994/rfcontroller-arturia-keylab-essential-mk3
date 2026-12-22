@@ -1,4 +1,4 @@
-# Arturia KeyLab Essential mk3 Â· RackForge controller
+# Arturia KeyLab Essential mk3 Ã‚Â· RackForge controller
 
 This repository owns the Arturia process driver, device protocol and package
 manifest. RackForge owns the SMALL user interface and shared controller API.
@@ -38,7 +38,7 @@ It does not install the package or touch a MIDI device.
   the Desktop executable for the pedal. Raw mode disables CC64.
 
 Desktop automatically connects each enabled SMALL package and starts in
-Session. Controllers â†’ Package â†’ Display source changes the view without
+Session. Controllers Ã¢â€ â€™ Package Ã¢â€ â€™ Display source changes the view without
 interrupting the musical inputs. The gallery only isolates display gestures.
 Close Desktop before using standalone MIDI diagnostics.
 Panel, surface and pedal text overrides may sit beside rackforge.exe.
@@ -84,8 +84,8 @@ tracks each press until its release. Local surface.txt bindings take priority.
 
 | RF-Organ input | Action | Light |
 | --- | --- | --- |
-| Pads 1–4 | Rotor off, brake, chorale, tremolo | Cyan |
-| Pads 5–8 | Percussion, harmonic, volume, decay | Amber |
+| Pads 1â€“4 | Rotor off, brake, chorale, tremolo | Cyan |
+| Pads 5â€“8 | Percussion, harmonic, volume, decay | Amber |
 | Arp and Chord | Upper and lower scanner | Violet |
 
 Dim lights show available actions, brighter lights indicate focus, and
@@ -95,3 +95,23 @@ violet indicates B. RF-Organ assigns eight generator and rotor parameters
 to the alternate faders and eight lower drawbars to the alternate knobs.
 The ninth pair keeps its original function. Other instruments use their
 existing Fn maps. The driver starts in A on each new connection.
+
+### Hardware checks with RF-Organ
+
+Desktop observed changes to all ten actions on the 61-key unit with
+firmware 0.0.17 and driver 0.11.0. The first fader and knob switched
+between upper 16′ and expression in A, and leakage and lower 16′ in B.
+The operator saw blue in A and purple in B. The bright third pad matched
+Chorale after the last rotor selection.
+
+Two observations still need diagnosis.
+
+- Repeated percussion toggles sometimes changed the apparent colors of
+  unrelated lights, including Up even when using the central encoder.
+  The driver test checks changes to the requested lamp table. It cannot
+  confirm the light emitted by the device. Compare the firmware light
+  readback with the requested table during a burst before attributing the
+  symptom to the transport or LED hardware.
+- Moving knob 1 alone produced occasional CC 99 events alongside CC 96.
+  A subsequent pass produced only the intended events. Compare the raw
+  encoder counters with decoded CCs before adding any filtering.
