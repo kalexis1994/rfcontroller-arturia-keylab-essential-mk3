@@ -123,6 +123,38 @@ fills vacant B slots while preserving custom assignments.
 | 7 | Mic distance | Room hardness | Board | Board damping |
 | 8 | Width | Mic pattern | Thump | Damper grip |
 
+### RF-5
+
+Bank opens ten independent switches. The eight pads follow the factory
+switch order. Each oscillator can mix several waves. Turning off all the
+waves for one oscillator silences that oscillator. Bright green lights
+indicate enabled filter routes, even if their modulation amount is zero.
+
+| Input | Function | Light |
+| --- | --- | --- |
+| Pads 1–2 | Oscillator A saw and pulse | Cyan |
+| Pads 3–5 | Oscillator B saw, triangle and pulse | Amber |
+| Pads 6–7 | Oscillator sync and unison | Violet |
+| Pad 8 | Filter keyboard tracking | Green |
+| Arp | Route Poly-Mod to the filter | Green |
+| Chord | Route wheel modulation to the filter | Green |
+
+Part B keeps the factory mixer faders and adds knobs for fine tuning
+and modulation. Adjust cutoff and resonance with knobs 5 and 6 while
+balancing oscillators A and B on faders 1 and 2. Part leaves pair 9
+alone. Personal assignments take precedence.
+
+| Pair | A fader | A knob | B fader | B knob |
+| --- | --- | --- | --- | --- |
+| 1 | Amp attack | A pulse width | A level | Vintage spread |
+| 2 | Amp decay | B detune | B level | B frequency |
+| 3 | Amp sustain | B frequency | Noise level | B detune |
+| 4 | Amp release | Filter envelope amount | A frequency | A pulse width |
+| 5 | Cutoff | Filter attack | B pulse width | Cutoff |
+| 6 | Resonance | Filter decay | Poly-Mod B amount | Resonance |
+| 7 | LFO frequency | Filter sustain | Wheel source mix | LFO frequency |
+| 8 | Poly-Mod envelope amount | Filter release | Glide | Poly-Mod envelope amount |
+
 ### Hardware checks with RF-Organ
 
 Desktop observed changes to all ten actions on the 61-key unit with
