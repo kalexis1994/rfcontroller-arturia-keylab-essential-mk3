@@ -1,4 +1,4 @@
-# Arturia KeyLab Essential mk3 · RackForge controller
+# Arturia KeyLab Essential mk3 Â· RackForge controller
 
 This repository owns the Arturia process driver, device protocol and package
 manifest. RackForge owns the SMALL user interface and shared controller API.
@@ -38,7 +38,7 @@ It does not install the package or touch a MIDI device.
   the Desktop executable for the pedal. Raw mode disables CC64.
 
 Desktop automatically connects each enabled SMALL package and starts in
-Session. Controllers → Package → Display source changes the view without
+Session. Controllers â†’ Package â†’ Display source changes the view without
 interrupting the musical inputs. The gallery only isolates display gestures.
 Close Desktop before using standalone MIDI diagnostics.
 Panel, surface and pedal text overrides may sit beside rackforge.exe.
@@ -74,3 +74,24 @@ driver opens the lab peer on IPv4 loopback port 47861. The headless ARM
 test can assign a temporary port using RACKFORGE_EMULATOR_PORT. Emulator
 sessions never open MIDI devices. They share the frame encoder, gesture
 decoder and parameter translation with the physical session.
+
+## Instrument controls with RackForge firmware
+
+In the Session display with a compatible PLAY instrument, Bank opens the
+action guide. Tap a lit input or use the encoder and press to confirm.
+Bank or Back restores the previous view and normal pad notes. The driver
+tracks each press until its release. Local surface.txt bindings take priority.
+
+| RF-Organ input | Action | Light |
+| --- | --- | --- |
+| Pads 1–4 | Rotor off, brake, chorale, tremolo | Cyan |
+| Pads 5–8 | Percussion, harmonic, volume, decay | Amber |
+| Arp and Chord | Upper and lower scanner | Violet |
+
+Dim lights show available actions, brighter lights indicate focus, and
+full brightness marks active settings. The LCD reports the exact state.
+Part toggles the Fn layer independently of Bank. Cyan indicates A and
+violet indicates B. RF-Organ assigns eight generator and rotor parameters
+to the alternate faders and eight lower drawbars to the alternate knobs.
+The ninth pair keeps its original function. Other instruments use their
+existing Fn maps. The driver starts in A on each new connection.
