@@ -3,7 +3,7 @@
 This repository owns the Arturia process driver, device protocol and package
 manifest. RackForge owns the SMALL user interface and shared controller API.
 Development currently uses a sibling checkout named **rackforge** with
-Controller API 1.3. The Rust dependencies in driver/Cargo.toml point to that
+Controller API 1.5. The Rust dependencies in driver/Cargo.toml point to that
 checkout. RackForge can build its own bundled snapshot independently.
 
 ## Build and verify
@@ -31,11 +31,16 @@ It does not install the package or touch a MIDI device.
   The driver owns page deltas, compression, lamp overrides, gestures and ADC
   calibration. Closing the input pipe ends the session.
 - The four logical keys and encoder drive SMALL. Parameter changes use
-  the existing map and stable source ID. Keyboard notes and pad strikes are
-  drained for scanner health. Routing these as musical notes is separate work.
+  the existing map and stable source ID. Live sessions deliver keyboard notes on
+  channel 1 and pad notes on channel 10 with their measured velocities.
+  Pitch bend, modulation and calibrated sustain use the same musical path.
+  The emulator stays silent. Use a calibrated pedal.txt beside
+  the Desktop executable for the pedal. Raw mode disables CC64.
 
-Use Settings → Screen → SMALL output in Desktop. Automatic chooses a single
-eligible package. Choose the named driver if more than one is installed.
+Desktop automatically connects each enabled SMALL package and starts in
+Session. Controllers → Package → Display source changes the view without
+interrupting the musical inputs. The gallery only isolates display gestures.
+Close Desktop before using standalone MIDI diagnostics.
 Panel, surface and pedal text overrides may sit beside rackforge.exe.
 
 ## Maintaining the bundled copy
@@ -57,5 +62,15 @@ Never commit firmware binaries, captures or generated packages here.
 The package manifest owns the SMALL source identity, inherited stock
 ports, legacy CC numbers and relative knob encoding. The driver returns
 current CCs and pitch bend. RackForge resolves session overrides and
-plugin maps. The optional desktop-compat feature builds the stock LITTLE
-fallback and the local emulator transport for the bundled host.
+plugin maps. The optional desktop-compat feature builds only the stock LITTLE
+fallback. The process driver supports USB and emulator sessions in either
+build.
+
+## Local emulator
+
+Controller API 1.4 reads the emulator flag in the SMALL display table.
+Desktop launches the installed driver with small-emulator-stdio. The
+driver opens the lab peer on IPv4 loopback port 47861. The headless ARM
+test can assign a temporary port using RACKFORGE_EMULATOR_PORT. Emulator
+sessions never open MIDI devices. They share the frame encoder, gesture
+decoder and parameter translation with the physical session.
