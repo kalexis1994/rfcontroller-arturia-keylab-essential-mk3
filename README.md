@@ -3,7 +3,7 @@
 This repository owns the Arturia process driver, device protocol and package
 manifest. RackForge owns the SMALL user interface and shared controller API.
 Development currently uses a sibling checkout named **rackforge** with
-Controller API 1.2. The Rust dependencies in driver/Cargo.toml point to that
+Controller API 1.3. The Rust dependencies in driver/Cargo.toml point to that
 checkout. RackForge can build its own bundled snapshot independently.
 
 ## Build and verify
@@ -51,3 +51,11 @@ The API types and wire description live in RackForge under
 crates/rackforge-controller-api/src/small.rs and docs/architecture/small-surfaces.md.
 The firmware lab and physical captures are separate from this repository.
 Never commit firmware binaries, captures or generated packages here.
+
+## Mapping ownership
+
+The package manifest owns the SMALL source identity, inherited stock
+ports, legacy CC numbers and relative knob encoding. The driver returns
+current CCs and pitch bend. RackForge resolves session overrides and
+plugin maps. The optional desktop-compat feature builds the stock LITTLE
+fallback and the local emulator transport for the bundled host.
