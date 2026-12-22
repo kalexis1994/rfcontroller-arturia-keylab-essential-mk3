@@ -155,6 +155,40 @@ alone. Personal assignments take precedence.
 | 7 | LFO frequency | Filter sustain | Wheel source mix | LFO frequency |
 | 8 | Poly-Mod envelope amount | Filter release | Glide | Poly-Mod envelope amount |
 
+### RF-106
+
+Press Bank to show the switches. Pulse and saw can sound together.
+Choose Chorus I or II directly. Press the selected chorus again to turn
+it off. The Home indicator follows the confirmed chorus setting.
+
+| Input | Function | Light |
+| --- | --- | --- |
+| Pads 1–2 | DCO pulse and saw | Cyan |
+| Pads 3–4 | Chorus I and II | Violet |
+| Pad 5 | PWM source | Cyan for LFO, dim for manual |
+| Pad 6 | Filter envelope polarity | Amber for negative, dim for positive |
+| Pad 7 | Amplifier mode | Green for gate, dim for envelope |
+| Pad 8 | High-pass filter | Blue for bass boost, dim green for flat, amber for 2, red for 3 |
+| Arp | Portamento switch | Blue |
+| Chord | Voice allocation | Red for unison, dim green for Poly 1, violet for Poly 2 |
+
+The following table shows the factory mapping. If learned controls take
+over attack or decay, the controller can recover them on free knobs 2
+and 4 in A. The corresponding knob and parameter must both be unassigned.
+Layer B keeps the five factory performance faders. Its first four knobs
+put the whole envelope together in either setup.
+
+| Pair | A fader | A knob | B fader | B knob |
+| --- | --- | --- | --- | --- |
+| 1 | Attack | PWM | Portamento time | Attack |
+| 2 | Decay | Sub level | Pitch bend to oscillator | Decay |
+| 3 | Sustain | Noise level | Pitch bend to filter | Sustain |
+| 4 | Release | Filter envelope amount | LFO trigger sensitivity | Release |
+| 5 | Cutoff | LFO to filter | Tuning | Cutoff |
+| 6 | Resonance | Filter key tracking | Sub level | Resonance |
+| 7 | LFO rate | LFO delay | Noise level | LFO rate |
+| 8 | LFO to oscillator | Amplifier level | Amplifier level | LFO to oscillator |
+
 ### Hardware checks with RF-Organ
 
 Desktop observed changes to all ten actions on the 61-key unit with
