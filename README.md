@@ -93,8 +93,35 @@ full brightness marks active settings. The LCD reports the exact state.
 Part toggles the Fn layer independently of Bank. Cyan indicates A and
 violet indicates B. RF-Organ assigns eight generator and rotor parameters
 to the alternate faders and eight lower drawbars to the alternate knobs.
-The ninth pair keeps its original function. Other instruments use their
-existing Fn maps. The driver starts in A on each new connection.
+The ninth pair keeps its original function. The driver starts in A on each
+new connection.
+
+### RF-Concert Grand
+
+Open Bank to use the piano actions. Each color group follows one live
+parameter. A continuous value between targets leaves the group dim.
+Arp and Chord select the key action while preserving the current program.
+
+| Input | Targets in physical order | Light |
+| --- | --- | --- |
+| Pads 1–4 | Warm 30%, Natural 44%, Bright 60%, Brilliant 75% | Amber |
+| Pads 5–8 | Low lid 2.9°, short stick 12°, half lid 24.4°, full lid 45.8° | Cyan |
+| Arp and Chord | Grand and upright action | Violet |
+
+Part switches these eight pairs independently of the action guide.
+The factory map provides A and the first eight faders on B. The driver
+fills vacant B slots while preserving custom assignments.
+
+| Pair | A fader | A knob | B fader | B knob |
+| --- | --- | --- | --- | --- |
+| 1 | Brightness | Hammer hardness | Felt | Action noise |
+| 2 | Dynamics | Hammer mass | Bloom | Release noise |
+| 3 | Decay | Detune | Clang | Pedal noise |
+| 4 | Unison | Sympathy | Phantoms | Click colour |
+| 5 | Air | Treble life | Prompt decay | Glide |
+| 6 | Room size | Lid | Tail | High frequency floor |
+| 7 | Mic distance | Room hardness | Board | Board damping |
+| 8 | Width | Mic pattern | Thump | Damper grip |
 
 ### Hardware checks with RF-Organ
 
