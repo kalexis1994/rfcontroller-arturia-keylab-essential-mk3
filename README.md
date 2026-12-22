@@ -24,7 +24,7 @@ It does not install the package or touch a MIDI device.
 
 - Stock firmware uses little@1, the existing MIDI endpoint matchers and the
   original character display. The normal process-v1 service owns those ports.
-- RackForge firmware 0.0.14 through 0.0.17 uses small@1 on the dedicated
+- RackForge firmware 0.0.14 through 0.0.18 uses small@1 on the dedicated
   RackForge SMALL MIDI pair. The 61-key unit was tested with 0.0.17.
   The host runs the small-stdio command with private pipes and no console.
   Desktop sends frames, navigation feedback and an optional parameter poll.
