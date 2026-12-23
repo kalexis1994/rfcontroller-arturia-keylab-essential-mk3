@@ -189,6 +189,43 @@ put the whole envelope together in either setup.
 | 7 | LFO rate | LFO delay | Noise level | LFO rate |
 | 8 | LFO to oscillator | Amplifier level | Amplifier level | LFO to oscillator |
 
+### RF-Musette
+
+Press Bank to open Actions. Part selects the bank for both the guide
+and the first eight faders and knobs. Blue indicates A and violet B.
+Outside Actions the pads play notes. The brightest register pad follows
+the instrument. Switching banks leaves the sound unchanged, so a register
+on the other bank has no active pad on this one.
+
+| Input | A | B |
+| --- | --- | --- |
+| Pad 1 | Clarinet · cyan | Harmonium · green |
+| Pad 2 | Celeste · violet | Violin · cyan |
+| Pad 3 | Bassoon · amber | Tremolo · violet |
+| Pad 4 | Bandoneon · amber | Musette · violet |
+| Pad 5 | Cello · amber | Accordion · green |
+| Pad 6 | Piccolo · cyan | Master · red |
+| Pad 7 | Organ · green | Cycle seven bass registers |
+| Pad 8 | Oboe · cyan | Key Touch · green |
+| Arp | Cassotto · amber | Cycle seven microphone layouts |
+| Chord | Free Bass · blue | Audience perspective · blue |
+
+The two cycles show the current choice on the LCD and change hue with
+the selection. Their default settings are dim. Microphone-specific
+parameters take effect when their layout is in use. Personal mappings
+take priority and pair 9 stays on master controls.
+
+| Pair | A fader | A knob | B fader | B knob |
+| --- | --- | --- | --- | --- |
+| 1 | Pallet opening | Bellows curve | Room level | Internal high-pass |
+| 2 | Attack kick | Bellows ceiling | Room size | Clip-on high-pass |
+| 3 | Pallet lift | Arm speed | Wall hardness | Treble spot distance |
+| 4 | Pallet closing | Bellows leak | Stereo width | Bass spot distance |
+| 5 | Pad seating | Bellows travel | Internal balance | ORTF height |
+| 6 | Reed drift | Reversal time | Clip-on balance | ORTF pattern |
+| 7 | Tremolo | Cassotto resonance | Spot ambience | Spaced pair spacing |
+| 8 | Bellows volume | Cassotto Q | ORTF distance | Single mic distance |
+
 ### Hardware checks with RF-Organ
 
 Desktop observed changes to all ten actions on the 61-key unit with
