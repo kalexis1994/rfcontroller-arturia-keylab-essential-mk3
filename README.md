@@ -265,6 +265,46 @@ violet and red. Pads 5–7 use blue, green and amber with cyan between stops.
 | 7 | LFO rate | LFO delay | LFO delay | Velocity depth |
 | 8 | LFO depth | Gain | Glide time | Bend range |
 
+### RF-D
+
+These RackForge stage mappings follow the two factory switch banks. Press
+Bank for Actions. Part switches the pads, Arp, Chord and pairs 1–8 together.
+Part is blue in A and violet in B. Pair 9 retains its master assignments.
+Closing Actions returns the pads to notes.
+
+| Input | A · Mixer and articulation | B · Modulation and tracking |
+| --- | --- | --- |
+| Pad 1 | Oscillator 1 · cyan | Oscillator modulation · violet |
+| Pad 2 | Oscillator 2 · cyan | Oscillator 3 keyboard tracking · green |
+| Pad 3 | Oscillator 3 · cyan | Filter tracking 1/3 · cyan |
+| Pad 4 | Noise · amber | Filter tracking 2/3 · cyan |
+| Pad 5 | External input · blue | White / pink noise · amber when pink |
+| Pad 6 | Glide · green | LO output feedback · red |
+| Pad 7 | Release uses decay · green | Hold S-Trigger · green |
+| Pad 8 | Filter modulation · violet | Oscillator 3 range |
+| Arp | Oscillator 1 wave | Oscillator 3 wave |
+| Chord | Oscillator 2 wave | Voice mode · mono to six voices |
+
+Waveform, range and voice selectors cycle through cyan, green, amber,
+violet, blue and red in instrument order. The LCD names the current
+selection. Enabled switches are bright. The two filter tracking switches
+can be combined. Lower the external level before enabling feedback.
+
+Hold B7 to assert the external trigger and release it to close the gate.
+Switching Part, leaving the guide or disconnecting also releases it.
+An encoder click on S-Trigger produces a short pulse.
+
+| Pair | A fader | A knob | B fader | B knob |
+| --- | --- | --- | --- | --- |
+| 1 | Amp attack | Oscillator 1 level | Tune | Oscillator 1 range |
+| 2 | Amp decay | Oscillator 2 level | Oscillator 2 frequency | Oscillator 2 range |
+| 3 | Amp sustain | Oscillator 3 level | Oscillator 3 frequency | Oscillator 3 range |
+| 4 | Contour amount | Noise level | Output level | Modulation mix |
+| 5 | Cutoff | Filter attack | Headphone level | Velocity to loudness |
+| 6 | Emphasis | Filter decay | Pitch CV | Pressure to filter |
+| 7 | Glide time | Filter sustain | Filter CV | Cutoff |
+| 8 | Modulation mix | External level | Loudness CV | Emphasis |
+
 ### Hardware checks with RF-Organ
 
 Desktop observed changes to all ten actions on the 61-key unit with
