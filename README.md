@@ -305,6 +305,25 @@ An encoder click on S-Trigger produces a short pulse.
 | 7 | Glide time | Filter sustain | Filter CV | Cutoff |
 | 8 | Modulation mix | External level | Loudness CV | Emphasis |
 
+### RF-EPiano
+
+Press Bank to use the pads as switches. Press it again to play notes.
+Part changes banks without loading another program. Knobs 1–3 follow
+the Home dials in both banks (Volume, Tremolo, Speaker). In B, faders
+1–3 also reach those controls in the same order. Other strip assignments
+are left alone.
+
+| Input | A · Blue Part | B · Violet Part |
+| --- | --- | --- |
+| Pads 1–4 | Cyan · Tremolo 0, 25, 50, 65% | Green · Volume 50, 70, 80, 90% |
+| Pads 5–8 | Amber · Speaker 0, 33, 67, 100% | Cyan · Tremolo 10, 35, 80, 100% |
+| Arp | Cyan · Tremolo off / 50% | Same |
+| Chord | Amber · Direct / full cabinet | Same |
+
+Bright pads indicate exact stops. Arp and Chord stay bright at any
+nonzero setting, including intermediate values set with a dial.
+The level pads affect instrument volume only. Master level stays on fader 9.
+
 ### Hardware checks with RF-Organ
 
 Desktop observed changes to all ten actions on the 61-key unit with
