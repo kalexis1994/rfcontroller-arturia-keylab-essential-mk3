@@ -324,6 +324,32 @@ Bright pads indicate exact stops. Arp and Chord stay bright at any
 nonzero setting, including intermediate values set with a dial.
 The level pads affect instrument volume only. Master level stays on fader 9.
 
+### RF-Tines
+
+Bank switches between notes and the action guide. Part switches the pads
+and strips together. Arp selects the preamp in either layer. In A, the
+second pad row and Chord follow the confirmed preamp, including changes
+from a program recall. Changing depth leaves the vibrato switch alone.
+
+| Input | A · Blue Part | B · Violet Part |
+| --- | --- | --- |
+| Pads 1–4 | Cyan · Bell 18, 26, 40, 60% | Amber · Hardness 22, 45, 60, 80% |
+| Pads 5–8 · Passive | Amber · Bass Boost 0, 50, 85, 100% | Green · Sustain 30, 50, 65, 80% |
+| Pads 5–8 · Console | Violet · Vibrato depth 20, 50, 75, 100% | Same sustain stops |
+| Arp | Amber · Passive / violet · Console | Same |
+| Chord · Passive | Cycle pickup model | Cycle pickup model |
+| Chord · Console | Violet · Vibrato on/off | Cycle pickup model |
+
+Pickup colors are blue for Production, cyan for Aperture and green for
+Register Aperture. Bright pads identify the selected stops.
+
+| Strip | A | B |
+| --- | --- | --- |
+| Faders 1–4 | Bass, Treble, Hammer, Tine | Hardness, Bell, Sustain, Dynamics |
+| Faders 5–8 | Pole, Twist, Speed, Intensity | Distance, Alignment, Bass Boost, Gain |
+| Knobs 1–4 | Hardness, Bell, Sustain, Dynamics | Hammer, Tine, Pole, Twist |
+| Knobs 5–8 | Distance, Alignment, Bass Boost, Gain | Bass, Treble, Speed, Intensity |
+
 ### Hardware checks with RF-Organ
 
 Desktop observed changes to all ten actions on the 61-key unit with
