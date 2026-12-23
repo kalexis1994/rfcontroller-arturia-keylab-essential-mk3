@@ -93,8 +93,11 @@ full brightness marks active settings. The LCD reports the exact state.
 Part toggles the Fn layer independently of Bank. Cyan indicates A and
 violet indicates B. RF-Organ assigns eight generator and rotor parameters
 to the alternate faders and eight lower drawbars to the alternate knobs.
-The ninth pair keeps its original function. The driver starts in A on each
-new connection.
+In A, all nine faders follow the upper drawbars from 16' through 1'.
+Fader 9 keeps the upper 1' drawbar in B. Knob 8 is free in A and retains
+its lower drawbar in B. Knob 9 controls master volume across instruments
+and layers. Master pan has no default hardware assignment. The driver
+starts in A on each new connection.
 
 ### RF-Concert Grand
 
@@ -213,7 +216,7 @@ on the other bank has no active pad on this one.
 The two cycles show the current choice on the LCD and change hue with
 the selection. Their default settings are dim. Microphone-specific
 parameters take effect when their layout is in use. Personal mappings
-take priority and pair 9 stays on master controls.
+take priority and knob 9 retains master volume.
 
 | Pair | A fader | A knob | B fader | B knob |
 | --- | --- | --- | --- | --- |
@@ -269,7 +272,7 @@ violet and red. Pads 5–7 use blue, green and amber with cyan between stops.
 
 These RackForge stage mappings follow the two factory switch banks. Press
 Bank for Actions. Part switches the pads, Arp, Chord and pairs 1–8 together.
-Part is blue in A and violet in B. Pair 9 retains its master assignments.
+Part is blue in A and violet in B. Knob 9 retains master volume.
 Closing Actions returns the pads to notes.
 
 | Input | A · Mixer and articulation | B · Modulation and tracking |
@@ -322,7 +325,7 @@ are left alone.
 
 Bright pads indicate exact stops. Arp and Chord stay bright at any
 nonzero setting, including intermediate values set with a dial.
-The level pads affect instrument volume only. Master level stays on fader 9.
+The level pads affect instrument volume only. Master level stays on knob 9.
 
 ### RF-Tines
 
