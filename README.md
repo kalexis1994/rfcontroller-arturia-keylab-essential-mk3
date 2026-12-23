@@ -226,6 +226,45 @@ take priority and pair 9 stays on master controls.
 | 7 | Tremolo | Cassotto resonance | Spot ambience | Spaced pair spacing |
 | 8 | Bellows volume | Cassotto Q | ORTF distance | Single mic distance |
 
+### RF-7
+
+Bank opens the guide. Part selects A (blue) or B (violet). The sixteen pad
+assignments follow the RF-7 factory layout. Closing the guide returns the
+pads to notes. Switching Part leaves the sound unchanged.
+
+| Input | A · Operators and performance | B · Quick edits |
+| --- | --- | --- |
+| Pad 1 | Operator 1 | Transpose to −12 semitones · blue |
+| Pad 2 | Operator 2 | Reset transpose · green |
+| Pad 3 | Operator 3 | Transpose to +12 semitones · violet |
+| Pad 4 | Operator 4 | Bend range · 2, 7, 12 semitones |
+| Pad 5 | Operator 5 | Envelope time · 0.5×, 1×, 2× |
+| Pad 6 | Operator 6 | Brightness · 0.6×, 1×, 1.4× |
+| Pad 7 | Mono / Poly · amber when mono | Velocity depth · 0.5×, 1×, 1.5× |
+| Pad 8 | Mod wheel target | LFO depth · zero or 0.3, violet |
+| Arp | Glide time · zero or 50, green | Aftertouch target |
+| Chord | Foot controller target | Breath controller target |
+
+Cyan shows enabled operators. Switching off all six can silence the sound.
+The modulation targets use blue for pitch, green for amplitude, violet for
+both and amber for EG bias. A target requires a matching MIDI source and
+nonzero range. Foot uses CC4, independent of the sustain switch on CC64.
+Glide sets the time parameter. A separate CC65 switch can inhibit the glide.
+
+The B quick edits follow live values. The default is dim. Bend uses blue,
+violet and red. Pads 5–7 use blue, green and amber with cyan between stops.
+
+| Pair | A fader | A knob | B fader | B knob |
+| --- | --- | --- | --- | --- |
+| 1 | Envelope time | Master tune | Pressure range | Pressure target |
+| 2 | Velocity depth | Bend range | Breath range | Breath target |
+| 3 | Wheel range | Breath range | Foot range | Foot target |
+| 4 | Glide time | Foot range | Wheel range | Wheel target |
+| 5 | Brightness | Breath target | LFO rate | Brightness |
+| 6 | Pressure range | Pressure target | LFO depth | Envelope time |
+| 7 | LFO rate | LFO delay | LFO delay | Velocity depth |
+| 8 | LFO depth | Gain | Glide time | Bend range |
+
 ### Hardware checks with RF-Organ
 
 Desktop observed changes to all ten actions on the 61-key unit with
