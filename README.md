@@ -81,14 +81,14 @@ In Session with a compatible PLAY instrument, hold Bank to inspect the
 current assignments and states. Turn the encoder or use Up and Down to
 scroll. Release Bank to restore the previous screen. Tap a pad to edit the
 sound directly. The header briefly shows the change. A short Bank tap
-switches between notes and actions for single-bank instruments. The driver
+switches between notes and actions unless the mapping reserves pads for actions. The driver
 tracks each press until its release. Local surface.txt bindings take priority.
 
 ### Program browser
 
 Tap Prog in a Play instrument to browse its programs. Select a program to
-return to the instrument Home or use Back to cancel. A long press only
-triggers the instrument-specific action, when assigned.
+return to the instrument Home or use Back to cancel. Prog glows dim cyan in Play and bright cyan in the program browser.
+Holding Prog opens the same browser once, without invoking a plugin action.
 
 ### RF-Organ
 
@@ -114,11 +114,9 @@ Arp and Chord toggle the upper and lower scanner in either bank.
 Scale cycles through Off, V1–V3 and C1–C3. The selected scanner mode
 is audible on manuals whose scanner is enabled.
 
-In Part A, hold Prog to enter Drawbar Live from the current physical faders.
-Hold it again to recover the previous upper registration and drawbars.
-Save synchronizes all nine positions to the editable registration and
-returns to Preset. It does not write the program to disk. Captures require
-all nine faders. Returning from Live remains available in Part B.
+In Part A, Save synchronizes the nine physical faders to the editable
+registration and returns to Preset. It does not write to disk. Prog is
+reserved for program browsing in both parts.
 
 Dim lights show available actions, brighter lights indicate focus, and
 full brightness marks active settings. The LCD reports the exact state.
@@ -197,7 +195,9 @@ alone. Personal assignments take precedence.
 
 ### RF-106
 
-Tap Bank to use the switches. Pulse and saw can sound together.
+All eight pads control the instrument immediately in Play. Hold Bank to
+inspect their assignments and release it to return. A short tap leaves the
+current controls unchanged. Pulse and saw can sound together.
 Choose Chorus I or II directly. Press the selected chorus again to turn
 it off. The Home indicator follows the confirmed chorus setting.
 
