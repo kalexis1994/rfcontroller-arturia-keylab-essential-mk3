@@ -84,6 +84,12 @@ sound directly. The header briefly shows the change. A short Bank tap
 switches between notes and actions for single-bank instruments. The driver
 tracks each press until its release. Local surface.txt bindings take priority.
 
+### Program browser
+
+Tap Prog in a Play instrument to browse its programs. Select a program to
+return to the instrument Home or use Back to cancel. A long press only
+triggers the instrument-specific action, when assigned.
+
 ### RF-Organ
 
 RF-Organ starts on bank 1. Tap Bank to switch between two action banks.
@@ -108,8 +114,8 @@ Arp and Chord toggle the upper and lower scanner in either bank.
 Scale cycles through Off, V1–V3 and C1–C3. The selected scanner mode
 is audible on manuals whose scanner is enabled.
 
-In Part A, Prog enters Drawbar Live from the current physical faders.
-Press it again to recover the previous upper registration and drawbars.
+In Part A, hold Prog to enter Drawbar Live from the current physical faders.
+Hold it again to recover the previous upper registration and drawbars.
 Save synchronizes all nine positions to the editable registration and
 returns to Preset. It does not write the program to disk. Captures require
 all nine faders. Returning from Live remains available in Part B.
