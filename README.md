@@ -77,31 +77,62 @@ decoder and parameter translation with the physical session.
 
 ## Instrument controls with RackForge firmware
 
-In the Session display with a compatible PLAY instrument, Bank opens the
-action guide. Tap a lit input or use the encoder and press to confirm.
-Bank or Back restores the previous view and normal pad notes. The driver
+In Session with a compatible PLAY instrument, hold Bank to inspect the
+current assignments and states. Turn the encoder or use Up and Down to
+scroll. Release Bank to restore the previous screen. Tap a pad to edit the
+sound directly. The header briefly shows the change. A short Bank tap
+switches between notes and actions for single-bank instruments. The driver
 tracks each press until its release. Local surface.txt bindings take priority.
 
-| RF-Organ input | Action | Light |
+### RF-Organ
+
+RF-Organ starts on bank 1. Tap Bank to switch between two action banks.
+Holding Bank shows only the active bank. Turn the encoder to browse all
+its assignments without changing banks.
+
+| Input | Bank 1 | Bank 2 |
 | --- | --- | --- |
-| Pads 1â€“4 | Rotor off, brake, chorale, tremolo | Cyan |
-| Pads 5â€“8 | Percussion, harmonic, volume, decay | Amber |
-| Arp and Chord | Upper and lower scanner | Violet |
+| Pad 1 | Leslie on/off · white | V1 |
+| Pad 2 | Brake · red | V2 |
+| Pad 3 | Chorale · blue / Tremolo · green | V3 |
+| Pad 4 | Hold for Tremolo · violet | Upper scanner on/off |
+| Pads 5–7 | Percussion on/off, harmonic, volume | C1, C2, C3 |
+| Pad 8 | Decay | Lower scanner on/off |
+
+Power and brake remember the last running speed. Pad 3 starts at Chorale
+when stopped or bypassed. Pad 4 temporarily overrides the rotor while held.
+Releasing it restores the underlying mode, including pedal changes made
+during the hold. Selecting a mode explicitly takes priority over the hold.
+
+Arp and Chord toggle the upper and lower scanner in either bank.
+Scale cycles through Off, V1–V3 and C1–C3. The selected scanner mode
+is audible on manuals whose scanner is enabled.
+
+In Part A, Prog enters Drawbar Live from the current physical faders.
+Press it again to recover the previous upper registration and drawbars.
+Save synchronizes all nine positions to the editable registration and
+returns to Preset. It does not write the program to disk. Captures require
+all nine faders. Returning from Live remains available in Part B.
 
 Dim lights show available actions, brighter lights indicate focus, and
 full brightness marks active settings. The LCD reports the exact state.
-Part toggles the Fn layer independently of Bank. Cyan indicates A and
+Tap Part to switch layers on release. Hold Part for the layer guide.
+Scroll with the encoder or Up and Down. A single list pairs F1 with K1
+through F9 with K9. Turning left from F1 takes you directly to K9.
+Moving a fader or knob focuses its row and still operates the assigned
+parameter. Releasing Part closes the guide without switching layers.
+Cyan indicates A and
 violet indicates B. RF-Organ assigns eight generator and rotor parameters
 to the alternate faders and eight lower drawbars to the alternate knobs.
 In A, all nine faders follow the upper drawbars from 16' through 1'.
-Fader 9 keeps the upper 1' drawbar in B. Knob 8 is free in A and retains
+Fader 9 keeps the upper 1' drawbar in B. Knob 8 controls Leslie amp drive in A and retains
 its lower drawbar in B. Knob 9 controls master volume across instruments
 and layers. Master pan has no default hardware assignment. The driver
 starts in A on each new connection.
 
 ### RF-Concert Grand
 
-Open Bank to use the piano actions. Each color group follows one live
+Tap Bank to use the piano actions. Each color group follows one live
 parameter. A continuous value between targets leaves the group dim.
 Arp and Chord select the key action while preserving the current program.
 
@@ -128,7 +159,7 @@ fills vacant B slots while preserving custom assignments.
 
 ### RF-5
 
-Bank opens ten independent switches. The eight pads follow the factory
+Tap Bank to select actions. The eight pads follow the factory
 switch order. Each oscillator can mix several waves. Turning off all the
 waves for one oscillator silences that oscillator. Bright green lights
 indicate enabled filter routes, even if their modulation amount is zero.
@@ -160,7 +191,7 @@ alone. Personal assignments take precedence.
 
 ### RF-106
 
-Press Bank to show the switches. Pulse and saw can sound together.
+Tap Bank to use the switches. Pulse and saw can sound together.
 Choose Chorus I or II directly. Press the selected chorus again to turn
 it off. The Home indicator follows the confirmed chorus setting.
 
@@ -194,7 +225,7 @@ put the whole envelope together in either setup.
 
 ### RF-Musette
 
-Press Bank to open Actions. Part selects the bank for both the guide
+Tap Bank to select Actions. Part selects the bank for both the guide
 and the first eight faders and knobs. Blue indicates A and violet B.
 Outside Actions the pads play notes. The brightest register pad follows
 the instrument. Switching banks leaves the sound unchanged, so a register
@@ -231,8 +262,8 @@ take priority and knob 9 retains master volume.
 
 ### RF-7
 
-Bank opens the guide. Part selects A (blue) or B (violet). The sixteen pad
-assignments follow the RF-7 factory layout. Closing the guide returns the
+Hold Bank for the guide. Part selects A (blue) or B (violet). The sixteen pad
+assignments follow the RF-7 factory layout. Tapping Bank again returns the
 pads to notes. Switching Part leaves the sound unchanged.
 
 | Input | A · Operators and performance | B · Quick edits |
@@ -294,7 +325,7 @@ selection. Enabled switches are bright. The two filter tracking switches
 can be combined. Lower the external level before enabling feedback.
 
 Hold B7 to assert the external trigger and release it to close the gate.
-Switching Part, leaving the guide or disconnecting also releases it.
+Switching Part, changing banks or disconnecting also releases it.
 An encoder click on S-Trigger produces a short pulse.
 
 | Pair | A fader | A knob | B fader | B knob |
@@ -329,7 +360,7 @@ The level pads affect instrument volume only. Master level stays on knob 9.
 
 ### RF-Tines
 
-Bank switches between notes and the action guide. Part switches the pads
+Bank switches between notes and actions. Part switches the pads
 and strips together. Arp selects the preamp in either layer. In A, the
 second pad row and Chord follow the confirmed preamp, including changes
 from a program recall. Changing depth leaves the vibrato switch alone.

@@ -34,7 +34,7 @@ impl Panel {
         let lights = header.lights.map(|rgb| rgb.map(|channel| channel >> 2));
         let lights: [u8; 12] = lights.as_flattened().try_into()?;
         let mut packet = vec![0; 23];
-        for (page, bytes) in pixels.chunks_exact(128).enumerate() {
+        for (page, bytes) in pixels.as_chunks::<128>().0.iter().enumerate() {
             let start = page * 128;
             if self
                 .previous
@@ -167,6 +167,15 @@ fn run(endpoint: &mut impl DisplayEndpoint, driver: &str, display: &SmallDisplay
             })
             .unwrap_or_default();
         let response = FrameReply {
+            guide_held: header.poll_controls
+                && endpoint.actions().is_some_and(|a| a.bank_button.held),
+            layer_held: header.poll_controls
+                && endpoint.actions().is_some_and(|a| a.layer_button.held),
+            positions: if header.poll_controls && lights.enabled != 0 {
+                endpoint.positions()
+            } else {
+                Vec::new()
+            },
             actions,
             held_actions,
             sequence,
