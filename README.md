@@ -75,6 +75,28 @@ test can assign a temporary port using RACKFORGE_EMULATOR_PORT. Emulator
 sessions never open MIDI devices. They share the frame encoder, gesture
 decoder and parameter translation with the physical session.
 
+## LIVE with RackForge firmware
+
+Version 0.27.0 declares a LIVE layout independently of the PLAY plugin maps.
+Enter a rack list, song, or setlist on SMALL. The eight pads follow the group
+of eight containing the cursor. Blue means available, amber means preview,
+green means active. A dark pad is silent. Tap a pad to preview, then press
+the encoder or GO to activate a playable cue. Rewind and Forward browse
+one step at a time. Bank cycles groups, including a short last group.
+Hold Bank and turn the encoder to inspect the current group.
+
+Faders 1–8 control temporary main-send levels. Cross the displayed mark to
+pick up a level after loading a rack or switching banks. Knobs 1–8 control
+pan. Part switches between sends 1–8 and 9–16. Hold Part for the list.
+Knob 9 retains master volume. Fader 9 retains its existing assignments.
+Explicit MIDI links for staged slots take priority over the default mix.
+
+Play and Stop control the sequencer, not cue activation. Tap sets tempo.
+Rec toggles MIDI capture on the focused lane and can start the transport.
+It does not save an audio file. Bright green, white and red indicate
+running, stopped and capture armed respectively. Loop and Metronome
+remain unassigned. No firmware update is needed.
+
 ## Instrument controls with RackForge firmware
 
 In Session with a compatible PLAY instrument, hold Bank to inspect the
